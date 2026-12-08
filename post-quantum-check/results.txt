@@ -1,0 +1,26 @@
+2026-12-08T12:56:04.346Z  node v26.13.1  openssl 3.5.9
+
+suleymankilinc.com
+  X25519 only          accepted (TLSv1.3)
+  X25519MLKEM768 only  accepted (TLSv1.3)
+  certificate key      ec prime256v1, issued by Let's Encrypt
+
+database.suleymankilinc.com
+  X25519 only          accepted (TLSv1.3)
+  X25519MLKEM768 only  accepted (TLSv1.3)
+  certificate key      ec prime256v1, issued by Let's Encrypt
+
+cloudflare.com
+  X25519 only          accepted (TLSv1.3)
+  X25519MLKEM768 only  accepted (TLSv1.3)
+  certificate key      ec prime256v1, issued by Google Trust Services
+
+www.google.com
+  X25519 only          accepted (TLSv1.3)
+  X25519MLKEM768 only  accepted (TLSv1.3)
+  certificate key      ec prime256v1, issued by Google Trust Services
+
+github.com
+  X25519 only          accepted (TLSv1.3)
+  X25519MLKEM768 only  refused: ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE
+  certificate key      ec prime256v1, issued by Sectigo Limited
